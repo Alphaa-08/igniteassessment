@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Books</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <span class="back-arrow" onclick="goBack()">←</span>
+    <h2 class="page-title" id="title"></h2>
+  </div>
+
+  <input id="searchBox" class="search" placeholder="Search">
+
+  <div id="books" class="books-grid"></div>
+
+  <p id="loading">Loading...</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

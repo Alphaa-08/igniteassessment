@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gutenberg Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="app-title">Gutenberg Project</h1>
+
+  <p class="app-desc">
+    A social cataloging website that allows you to
+    freely search its database of books,
+    annotations, and reviews.
+  </p>
+
+  <div class="genre-grid">
+
+    <button class="genre" onclick="openCategory('fiction')">📖 Fiction <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('drama')">🎭 Drama <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('history')">🏺 History <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('philosophy')">🧠 Philosophy <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('romance')">❤️ Romance <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('mystery')">🕵️ Mystery <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('horror')">👻 Horror <span class="arrow">➜</span></button>
+    <button class="genre" onclick="openCategory('adventure')">🧭 Adventure <span class="arrow">➜</span></button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
